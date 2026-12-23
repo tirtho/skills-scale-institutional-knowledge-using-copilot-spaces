@@ -1,16 +1,20 @@
-# Scale institutional knowledge using Copilot Spaces
+# OctoAcme Project Management
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+OctoAcme guides cross-functional projects through initiation, planning, execution, release, and retrospective. Initiation validates the business need, measurable outcomes, stakeholders, timeline, risks, and resource needs in a project one-pager. Once approved, planning turns the initiative into prioritized, shippable backlog increments with acceptance criteria, estimates, owners, a Definition of Done, dependencies, and a release plan.
 
-Hey tirtho!
+During execution, teams track work on a project board from Backlog through Done, deliver iteratively, and keep risks and dependencies visible in a risk register. Product Managers define outcomes and prioritize work; Project Managers coordinate delivery, schedules, risks, and communications; Developers build and test; QA validates quality and acceptance; and stakeholders provide input and approvals.
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+Communication combines regular team and stakeholder touchpoints: delivery standups, PM/Product Manager syncs, weekly status updates, milestone demos or reviews, and escalation from the team through the PM and Product Lead to the Sponsor. Updates should surface progress, next steps, blockers, risks, and decisions needed, with a project README or release document serving as the source of truth.
 
-Remember, it's self-paced so feel free to take a break! ☕️
+Quality is integrated throughout delivery with unit and applicable integration tests, CI checks, security scanning, pull-request review, and manual QA when needed. Releases require acceptance criteria and checks to pass, release notes, rollback or mitigation plans, staging smoke tests, and post-deployment verification. Retrospectives after sprints, releases, milestones, or incidents convert lessons into owned, time-bound improvement actions.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/tirtho/skills-scale-institutional-knowledge-using-copilot-spaces/issues/1)
+## Process documents
 
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+- [Project Management Overview](docs/octoacme-project-management-overview.md)
+- [Project Initiation](docs/octoacme-project-initiation.md)
+- [Project Planning](docs/octoacme-project-planning.md)
+- [Execution and Tracking](docs/octoacme-execution-and-tracking.md)
+- [Risk Management and Communication](docs/octoacme-risks-and-communication.md)
+- [Release and Deployment](docs/octoacme-release-and-deployment.md)
+- [Retrospective and Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
+- [Roles and Personas](docs/octoacme-roles-and-personas.md)
